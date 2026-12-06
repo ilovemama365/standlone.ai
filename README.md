@@ -1,0 +1,2 @@
+# standlone.ai
+ai agent
